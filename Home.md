@@ -8,6 +8,8 @@ In order to start using the tool you can just one a new blank Power Bi Desktop, 
 
 This will run a batch process to start a new Power Bi Desktip file from a template with all the analysis we want. It might take a some minutes depending on the size of your tables (rows and columns). Consider that analyze a distribution for each text (getting count of values) or numeric column (getting percentiles) it's an intense process. You should be worried about the size of our Data Quality Report because it will only analyze the data loading only the result and not the data itself.
 
+Authentication
+
 The authentication to continue our process is the one that says "Windows Credentials" and current logged in account. Power Bi needs an authentication that's why it's asking for it. Because we have a local environment with an instance of analysis services runing at the back it should be enough.
 
 ![Authentication](https://64.media.tumblr.com/7c0b759c4520ae124a0309803a6a2c76/46523c88bcd4a182-02/s1280x1920/eafeada9f44155096d5a4c06f0bc1d5df4ecb172.png)
